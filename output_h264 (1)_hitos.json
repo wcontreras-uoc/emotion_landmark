@@ -1,0 +1,36 @@
+{
+  "video_id": "output_h264 (1)",
+  "video_filename": "output_h264 (1).mp4",
+  "fecha_actualizacion": "2026-03-23T16:31:11.981674",
+  "actualizado_por": "Lucrezia",
+  "hitos": [
+    {
+      "id": 1,
+      "juego_codigo": "TANGRAM2",
+      "juego_nombre": "Tangram 2",
+      "tiempo_inicio": 136.137122,
+      "tiempo_fin": 221.213381
+    },
+    {
+      "id": 2,
+      "juego_codigo": "FARM",
+      "juego_nombre": "Farm",
+      "tiempo_inicio": 54.610952,
+      "tiempo_fin": 120.350553
+    },
+    {
+      "id": 3,
+      "juego_codigo": "LGAME",
+      "juego_nombre": "LGAME",
+      "tiempo_inicio": 383.107536,
+      "tiempo_fin": 444.843845
+    },
+    {
+      "id": 4,
+      "juego_codigo": "FARM",
+      "juego_nombre": "Farm",
+      "tiempo_inicio": 580.649767,
+      "tiempo_fin": 641.718861
+    }
+  ]
+}
